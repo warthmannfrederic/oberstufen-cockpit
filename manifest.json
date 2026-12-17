@@ -1,0 +1,9 @@
+{
+  "id": "oberstufen-cockpit",
+  "name": "Oberstufen-Cockpit",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Organisation der Qualifikationsphase (G9) am bayerischen Gymnasium – Noten, Stundenplan, Kalender, Lerntagebuch, Abitur-Prognose",
+  "author": "Oberstufen-Cockpit",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,21 @@
+{
+  "name": "oberstufen-cockpit",
+  "version": "0.1.0",
+  "description": "Obsidian-Plugin für die Qualifikationsphase am bayerischen G9-Gymnasium",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "esbuild": "^0.19.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "obsidian": "^1.4.0"
+  }
+}
